@@ -332,6 +332,7 @@ Server-side integrations for accepting x402 payments.
 
 **FastAPI**
 - [FastAPI example](https://github.com/coinbase/x402/tree/main/examples/python) - Complete implementation.
+- [mcp-payments](https://github.com/nyx-builds/mcp-payments) ⭐ **Community** - Full payment execution layer for AI agents. MCP server + CLI + ASGI middleware. Charge, refund, escrow, split payments, HTTP 402 enforcement. Multi-provider (internal ledger, Stripe, x402 crypto). Pricing integrated into MCP tool discovery. Works with Claude Desktop, Cursor, FastAPI. MIT, Python 3.10+, 226 passing tests. ([PyPI](https://pypi.org/project/mcp-payments/))
 - [x402-agent-monetizer](https://github.com/minhthai1995/x402-agent-monetizer) ⭐ **Community** - Drop-in `@paywall` decorator for FastAPI. One decorator gates any endpoint behind USDC on Base. Includes a companion `Client` class (auto-pay + retry), sync/async support, preserves FastAPI dependency injection via `inspect.signature.replace()`. MIT, Python 3.10+, 3 passing tests.
 
 **Client Libraries**
